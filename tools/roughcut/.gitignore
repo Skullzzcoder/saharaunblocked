@@ -1,0 +1,23 @@
+# roughcut's analysis cache - content-hashed, regenerable, sometimes large
+.roughcut/
+
+# generated outputs
+cutlist.json
+timeline.fcpxml
+cuts.edl
+flagged.txt
+*-preview.mp4
+*-proxy.mov
+*-normalized.*
+*-thumbs/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
